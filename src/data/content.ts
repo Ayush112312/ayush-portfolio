@@ -10,8 +10,9 @@ export interface SocialLink {
 
 /**
  * Placeholder contact details — swap these for Ayush's real profiles before launch.
- * The project live URLs use the reserved `.example` TLD on purpose so they are
- * clearly marked as placeholders.
+ * Project live URLs that are still unknown use the reserved `.example` TLD on purpose
+ * so they are clearly marked as placeholders. GANGSTA EDITZ points to its real
+ * YouTube channel.
  */
 export const site = {
   name: 'Ayushman Giri',
@@ -197,6 +198,8 @@ export interface Project {
   description: string;
   tags: string[];
   liveUrl: string;
+  /** Optional link text — defaults to "Visit live site" when omitted. */
+  liveLabel?: string;
   theme: ProjectTheme;
   overview: string;
   focus: string[];
@@ -269,7 +272,8 @@ export const projects: Project[] = [
     description:
       'A creative video editing brand focused on cinematic edits and visual storytelling.',
     tags: ['Video Editing', 'Motion Graphics', 'Branding', 'Storytelling'],
-    liveUrl: 'https://gangsta-editz.example.com',
+    liveUrl: 'https://www.youtube.com/@GangstaEditz127',
+    liveLabel: 'Visit YouTube channel',
     theme: 'film',
     overview:
       'GANGSTA EDITZ is a creative video editing brand centred on cinematic edits and visual storytelling. It is where rhythm, atmosphere and bold titles come together to turn ordinary clips into something with a point of view.',

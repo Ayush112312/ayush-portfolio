@@ -185,7 +185,7 @@ export function Projects() {
                         className="group inline-flex items-center gap-1.5 py-1 text-sm font-medium text-paper"
                       >
                         <span className="border-b border-white/25 pb-0.5 transition-colors duration-300 group-hover:border-accent group-hover:text-accent">
-                          Visit live site
+                          {project.liveLabel ?? 'Visit live site'}
                         </span>
                         <ArrowUpRight
                           size={15}

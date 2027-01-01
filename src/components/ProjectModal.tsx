@@ -133,7 +133,7 @@ export function ProjectModal({ project, onClose, onNext }: ProjectModalProps) {
                   rel="noopener noreferrer"
                   className="btn btn-primary"
                 >
-                  Visit live site
+                  {project.liveLabel ?? 'Visit live site'}
                   <ArrowUpRight size={17} strokeWidth={1.8} aria-hidden="true" />
                 </a>
                 <button type="button" onClick={onNext} className="btn btn-secondary group">

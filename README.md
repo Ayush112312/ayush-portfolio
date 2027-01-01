@@ -98,7 +98,7 @@ Almost everything lives in **`src/data/content.ts`**:
 
 - `site` — name, role, email, socials
 - `navLinks`, `marqueeItems`, `interests`, `skills`
-- `projects` — title, tagline, overview, focus, approach, tags, `liveUrl`, visual theme
+- `projects` — title, tagline, overview, focus, approach, tags, `liveUrl` (+ optional `liveLabel` for the link text), visual theme
 - `showcaseCategories`, `showcaseItems` — category, title, caption, artwork key
 - `journeySteps` — number, kicker, title, body
 
@@ -114,7 +114,7 @@ Nothing here should be presented as real until these are swapped:
 | --------------------------------------------- | ------------------------------------------------------- |
 | `hello@ayushman.dev`                         | `src/data/content.ts` → `site.email` (and `index.html` noscript) |
 | `@your-handle` / `your-handle` social URLs   | `src/data/content.ts` → `site.socials`                  |
-| `https://oursgpt.example.com` etc.            | `src/data/content.ts` → each project's `liveUrl` (reserved `.example` domains) |
+| `https://oursgpt.example.com`, `https://oursnotes.example.com`, `https://spiderx.example.com` | `src/data/content.ts` → those projects' `liveUrl` (reserved `.example` domains). **GANGSTA EDITZ** already links to its real YouTube channel (`@GangstaEditz127`). |
 | `https://example.com/` canonical              | `index.html` → `<link rel="canonical">`                 |
 | `/og-image.png` social image                  | `index.html` → make `og:image` / `twitter:image` absolute after you have a live domain |
 | Gallery captions & journey copy               | `src/data/content.ts` — refine with real work as it ships |
